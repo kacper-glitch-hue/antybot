@@ -1,0 +1,8 @@
+# Ile sekund gracz ma na przejscie weryfikacji
+timeout-seconds: 30
+# Ile zadan musi wykonac
+challenges-required: 2
+# Ile bledow w GUI zanim dostanie kicka
+max-failures: 3
+# Czy zapamietywac zweryfikowanych (verified.yml)
+remember-verified: true
